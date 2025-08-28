@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>MRM Marketing</title>
+
+  <!-- GSAP + ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-gray-50 font-sans">
+
+  <!-- Header -->
+  <header class="w-full h-[12vh] shadow-xl flex items-center justify-between px-12 bg-white sticky top-0 z-50">
+    <p class="font-extrabold text-4xl text-blue-800">MRM MARKETING</p>
+    <nav class="flex space-x-6">
+      <a href="#sobre" class="text-xl font-medium text-blue-700 hover:text-white hover:bg-blue-500 px-4 py-2 rounded transition">SOBRE NÓS</a>
+      <a href="#historia" class="text-xl font-medium text-blue-700 hover:text-white hover:bg-blue-500 px-4 py-2 rounded transition">HISTÓRIA</a>
+      <a href="#visao" class="text-xl font-medium text-blue-700 hover:text-white hover:bg-blue-500 px-4 py-2 rounded transition">VISÃO</a>
+      <a href="#missao" class="text-xl font-medium text-blue-700 hover:text-white hover:bg-blue-500 px-4 py-2 rounded transition">MISSÃO</a>
+      <a href="#valores" class="text-xl font-medium text-blue-700 hover:text-white hover:bg-blue-500 px-4 py-2 rounded transition">VALORES</a>
+    </nav>
+  </header>
+
+  <!-- Conteúdo -->
+  <main class="px-12 py-16 space-y-24 max-w-5xl mx-auto">
+    
+    <!-- SOBRE NÓS -->
+    <section id="sobre" class="bg-white p-10 rounded-xl shadow-md gsap-section">
+      <h2 class="text-4xl font-bold mb-6 text-blue-700">Sobre Nós</h2>
+      <p class="text-gray-700 text-2xl">
+        A <strong>MRM Marketing</strong> é uma agência especializada em marketing digital, branding e performance. Atuamos no mercado há mais de uma década ajudando empresas a crescerem no ambiente digital por meio de estratégias inteligentes, criativas e orientadas a dados.
+        <br><br>
+        Com uma equipe multidisciplinar formada por especialistas em SEO, tráfego pago, design, conteúdo e automação, oferecemos soluções sob medida para cada cliente, sempre focando em resultados reais e mensuráveis. Nosso objetivo é tornar sua marca mais forte, visível e relevante.
+      </p>
+    </section>
+
+    <!-- HISTÓRIA -->
+    <section id="historia" class="bg-white p-10 rounded-xl shadow-md gsap-section">
+      <h2 class="text-4xl font-bold mb-6 text-blue-700">Nossa História</h2>
+      <p class="text-gray-700 text-2xl">
+        Fundada em 2010, a MRM Marketing começou como uma pequena consultoria de marketing atendendo empresas locais. Ao longo dos anos, nos reinventamos diversas vezes para acompanhar as transformações do mercado digital.
+        <br><br>
+        Passamos de campanhas impressas e publicidade tradicional para nos tornarmos referência em marketing digital de alta performance. Hoje, atendemos clientes em todo o Brasil e no exterior, com cases de sucesso em diversos segmentos, como tecnologia, varejo, saúde, educação e muito mais.
+      </p>
+    </section>
+
+    <!-- VISÃO -->
+    <section id="visao" class="bg-white p-10 rounded-xl shadow-md gsap-section">
+      <h2 class="text-4xl font-bold mb-6 text-blue-700">Visão</h2>
+      <p class="text-gray-700 text-2xl">
+        Ser reconhecida como uma das agências mais inovadoras e estratégicas da América Latina, contribuindo ativamente para o sucesso de marcas que desejam se destacar no ambiente digital.
+        <br><br>
+        Buscamos evoluir constantemente, acompanhando as tendências tecnológicas, o comportamento do consumidor e as melhores práticas do mercado, com o objetivo de oferecer sempre soluções atualizadas e eficazes.
+      </p>
+    </section>
+
+    <!-- MISSÃO -->
+    <section id="missao" class="bg-white p-10 rounded-xl shadow-md gsap-section">
+      <h2 class="text-4xl font-bold mb-6 text-blue-700">Missão</h2>
+      <p class="text-gray-700 text-2xl">
+        Nossa missão é conectar empresas e pessoas por meio do marketing digital. Atuamos com estratégia, criatividade e análise de dados para transformar ideias em ações que geram impacto real.
+        <br><br>
+        Queremos empoderar nossos clientes com campanhas que não apenas divulgam produtos ou serviços, mas que contam histórias, constroem marcas sólidas e geram valor de longo prazo. Acreditamos que cada projeto é único e merece atenção personalizada.
+      </p>
+    </section>
+
+    <!-- VALORES -->
+    <section id="valores" class="bg-white p-10 rounded-xl shadow-md gsap-section">
+      <h2 class="text-4xl font-bold mb-6 text-blue-700">Nossos Valores</h2>
+      <ul class="list-disc pl-6 text-gray-700 text-2xl space-y-3">
+        <li><strong>Transparência:</strong> Relacionamentos baseados em confiança, clareza e honestidade com clientes, parceiros e equipe.</li>
+        <li><strong>Inovação:</strong> Buscar constantemente novas formas de pensar, criar e entregar soluções.</li>
+        <li><strong>Foco no cliente:</strong> Entender a fundo as necessidades e objetivos de quem atendemos para superar expectativas.</li>
+        <li><strong>Colaboração:</strong> Trabalhar em equipe, valorizando diferentes pontos de vista e talentos.</li>
+        <li><strong>Comprometimento:</strong> Entregar o melhor em cada projeto, com responsabilidade, agilidade e excelência.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- GSAP Script -->
+  <script>
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.utils.toArray(".gsap-section").forEach((section, i) => {
+      gsap.from(section, {
+        opacity: 0,
+        y: 100,
+        duration: 1,
+        delay: i * 0.1,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: section,
+          start: "top 80%",
+          toggleActions: "play none none none"
+        }
+      });
+    });
+  </script>
+</body>
+</html>
